@@ -2,11 +2,6 @@
 
 A C++ backend with a React + TypeScript frontend.
 
-Aditya Upadhyay · 2501330100038 · B.Tech CSE-A, Semester III · NIET Greater Noida
-Data Structures and Algorithms II (CCSE0301) · SDG 9
-
----
-
 ## What this is
 
 A drone path planner for a grid of urban airspace. The subject of the project is not A\* itself:
