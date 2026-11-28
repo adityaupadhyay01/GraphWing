@@ -1,4 +1,4 @@
-# Grid-Based Drone Path Planning
+# GraphWing — grid-based drone path planning
 
 A C++ backend with a React + TypeScript frontend.
 

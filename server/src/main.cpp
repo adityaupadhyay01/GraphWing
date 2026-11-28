@@ -468,7 +468,7 @@ int main(int argc, char** argv) {
     std::signal(SIGINT, on_signal);
     std::signal(SIGTERM, on_signal);
 
-    std::cout << "Drone path planning backend\n"
+    std::cout << "GraphWing backend\n"
               << "  http://" << host << ":" << port << "/\n"
               << "  " << map_count << " maps, " << planner::structure_count()
               << " OPEN-list structures, " << workers << " workers\n"

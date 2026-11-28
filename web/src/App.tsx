@@ -284,7 +284,7 @@ export function App() {
     const err = scenariosQuery.error;
     return (
       <main className="shell">
-        <h1>Drone Path Planning</h1>
+        <h1>GraphWing</h1>
         <p className="verdict bad">
           Could not reach the API.{' '}
           {err instanceof ApiError ? `${err.code}: ${err.message}` : String(err)}
@@ -312,7 +312,7 @@ export function App() {
     <main className="shell">
       <header className="masthead">
         <div>
-          <h1>Drone Path Planning — what the drone does, step by step</h1>
+          <h1>GraphWing — what the drone does, step by step</h1>
         </div>
         <span className="engine" data-ok={healthQuery.data?.engine.loaded ? 'yes' : 'no'}>
           {healthQuery.data?.engine.loaded ? 'C++ engine connected' : 'engine status unknown'}
