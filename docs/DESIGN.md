@@ -3,8 +3,7 @@
 **Grid-Based Drone Path Planning Simulation**
 DSA-II (CCSE0301) · Review 2 · Month 2
 
-Aditya Upadhyay · 2501330100038 · B.Tech CSE-A, Semester III · NIET Greater Noida
-Faculty: Mr. Shamshad Ali · SDG 9
+SDG 9
 
 How the planner is put together: the layers, the algorithms in pseudocode, the flow of
 control through each one, and the screens it prints. Written so the logic can be followed

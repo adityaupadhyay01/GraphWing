@@ -313,10 +313,6 @@ export function App() {
       <header className="masthead">
         <div>
           <h1>Drone Path Planning — what the drone does, step by step</h1>
-          <div className="byline">
-            Aditya Upadhyay · 2501330100038 · B.Tech CSE-A Sem III · DSA II (CCSE0301) · NIET
-            Greater Noida
-          </div>
         </div>
         <span className="engine" data-ok={healthQuery.data?.engine.loaded ? 'yes' : 'no'}>
           {healthQuery.data?.engine.loaded ? 'C++ engine connected' : 'engine status unknown'}
